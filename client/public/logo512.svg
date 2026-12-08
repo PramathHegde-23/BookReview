@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#4A90E2"/>
+  <text x="256" y="256" font-family="Arial, sans-serif" font-size="192" font-weight="bold" text-anchor="middle" dominant-baseline="middle" fill="white">BR</text>
+  <path d="M106 350 L406 350" stroke="white" stroke-width="20" stroke-linecap="round"/>
+  <path d="M156 400 L356 400" stroke="white" stroke-width="16" stroke-linecap="round"/>
+</svg>
